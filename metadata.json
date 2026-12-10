@@ -1,0 +1,6 @@
+{
+  "name": "VoiceSync Studio",
+  "description": "Frame-accurate AI voiceover replacement and zero-drift video synchronization studio for explainer videos.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
